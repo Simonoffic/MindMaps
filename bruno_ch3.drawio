@@ -1,9 +1,36 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Страница-1" id="ZTFlnC6B4IeXQM4LZ-vQ">
-    <mxGraphModel dx="2030" dy="1081" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2580" dy="993" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="cYzr1tysZt-znuQ-6xVY-3" edge="1" parent="1" source="cYzr1tysZt-znuQ-6xVY-1" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;" target="cYzr1tysZt-znuQ-6xVY-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cYzr1tysZt-znuQ-6xVY-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Последовательнастная логика" vertex="1">
+          <mxGeometry height="80" width="150" x="350" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="cYzr1tysZt-znuQ-6xVY-6" edge="1" parent="1" source="cYzr1tysZt-znuQ-6xVY-2" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;" target="cYzr1tysZt-znuQ-6xVY-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cYzr1tysZt-znuQ-6xVY-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Синхронизация" vertex="1">
+          <mxGeometry height="40" width="100" x="80" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="cYzr1tysZt-znuQ-6xVY-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="clock signal" vertex="1">
+          <mxGeometry height="30" width="80" x="90" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="cYzr1tysZt-znuQ-6xVY-11" edge="1" parent="1" source="cYzr1tysZt-znuQ-6xVY-5" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;" target="cYzr1tysZt-znuQ-6xVY-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cYzr1tysZt-znuQ-6xVY-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;XDC:&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;set_property -dict { PACKAGE_PIN E3 IOSTANDARD LVCMOS33 } \&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;[get_ports { clk }]; # IO_L12P_T1_MRCC_35 Sch=clk100mhz&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;b&gt;create_clock&lt;/b&gt; -add -&lt;b&gt;name&lt;/b&gt; clk -&lt;b&gt;period&lt;/b&gt; 10.00 -&lt;b&gt;waveform&lt;/b&gt; {0 5}\&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;[get_ports { clk }];&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;Тут мы назначаем на физический вывод порт clk, а затем говорим, что clk - это тактовый сигнал с определенным периодом и формой (период и форма согласуются с частотой кварцевого генератора на схеме)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="145" width="420" x="-250" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="cYzr1tysZt-znuQ-6xVY-8" edge="1" parent="1" source="cYzr1tysZt-znuQ-6xVY-4" style="edgeStyle=orthogonalEdgeStyle;shape=connector;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.901;entryY=0.005;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;" target="cYzr1tysZt-znuQ-6xVY-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cYzr1tysZt-znuQ-6xVY-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;По желанию через Clocking Wizard можно создать производные тактовые сигналы (быстрее/медленнее).&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Далее в коде SV создается экземпляр Clocking Wizard с входом (основной клок) и выходами (производные клоки&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt; &lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;locked и reset&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;).&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;Ограничения XDC добавляются автоматически. Вручную нужно их описывать только в специфических случаях.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="420" x="-250" y="660" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
